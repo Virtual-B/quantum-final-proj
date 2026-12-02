@@ -1,0 +1,61 @@
+{
+ "created_at": "2026-12-02T05:44:31+00:00",
+ "qpu_mode": "off",
+ "num_reads_per_sampler": 2000,
+ "base_seed": 42,
+ "software_versions": {
+  "dwave-ocean-sdk": "9.5.0",
+  "dimod": "0.12.22",
+  "dwave-system": "1.36.0",
+  "dwave-samplers": "1.8.0",
+  "dwave-cloud-client": "0.14.8",
+  "minorminer": "0.2.22",
+  "dwave-networkx": "0.8.19",
+  "networkx": "3.7",
+  "numpy": "2.4.2",
+  "pandas": "3.0.1",
+  "matplotlib": "3.10.8",
+  "python": "3.13.7"
+ },
+ "platform": "Windows-11-10.0.26200-SP0",
+ "formulation": {
+  "A_onehot": 2.0,
+  "B_conflict": 1.0,
+  "symmetry_breaking": "first link fixed to wavelength 1",
+  "variable_label": "x_<link>_<wavelength>, wavelengths 1..K"
+ },
+ "sa": {
+  "sampler": "dwave.samplers.SimulatedAnnealingSampler",
+  "settings": "defaults except num_reads and seed (num_sweeps=1000, geometric schedule, auto beta_range)",
+  "seeds": {
+   "wa_run_l8_a_K3": 925856944,
+   "wa_run_l8_a_K4": 1865155875,
+   "wa_run_l8_a_K5": 1075949003,
+   "wa_run_l8_b_K2": 2101154121,
+   "wa_run_l8_b_K3": 810308910,
+   "wa_run_l8_b_K4": 644070241,
+   "wa_run_l12_a_K2": 2114583697,
+   "wa_run_l12_a_K3": 1402693015,
+   "wa_run_l12_a_K4": 1591756853,
+   "wa_run_l12_b_K3": 1610408872,
+   "wa_run_l12_b_K4": 1422903972,
+   "wa_run_l12_b_K5": 263311737,
+   "wa_verify_1_K3": 470175410,
+   "wa_verify_2_K3": 809075255,
+   "wa_verify_3_K3": 254466648,
+   "wa_verify_4_K2": 395516287
+  }
+ },
+ "qa": null,
+ "embedding_study_target": "ideal pegasus P16 (dwave_networkx)",
+ "instance_seeds": {
+  "wa_run_l12_a": 691108985,
+  "wa_run_l12_b": 829803661,
+  "wa_run_l8_a": 2005038116,
+  "wa_run_l8_b": 2100029040,
+  "wa_verify_1": null,
+  "wa_verify_2": null,
+  "wa_verify_3": 355206044,
+  "wa_verify_4": null
+ }
+}

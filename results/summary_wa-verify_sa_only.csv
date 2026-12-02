@@ -1,0 +1,5 @@
+instance,|V|,|E|,chi,K,logical_vars,aux_vars,couplers,ref min conflicts,physical_qubits (QA),qubits / logical var,max_chain_len (QA),mean_chain_len (QA),chain_strength (QA),SA: lowest_energy,SA: feasible_fraction,SA: onehot_valid_fraction,SA: conflict_only_fraction,SA: best_conflicts,SA: mean_conflicts,SA: best_feasible_objective,SA: mean_feasible_objective,SA: optimal_fraction,SA: lowest_energy_feasible,QA: lowest_energy,QA: feasible_fraction,QA: onehot_valid_fraction,QA: conflict_only_fraction,QA: best_conflicts,QA: mean_conflicts,QA: best_feasible_objective,QA: mean_feasible_objective,QA: optimal_fraction,QA: lowest_energy_feasible,QA: mean_chain_break_fraction,QA: qpu_access_time_ms
+wa_verify_1_K3,4,4,3,3,9,0,15,0,,,,,,0.0,0.917,1.0,0.083,0.0,0.083,0.0,0.0,0.917,True,,,,,,,,,,,,
+wa_verify_2_K3,5,5,3,3,12,0,21,0,,,,,,0.0,0.954,1.0,0.046,0.0,0.0465,0.0,0.0,0.954,True,,,,,,,,,,,,
+wa_verify_3_K3,6,8,3,3,15,0,36,0,,,,,,0.0,0.6995,1.0,0.3005,0.0,0.305,0.0,0.0,0.6995,True,,,,,,,,,,,,
+wa_verify_4_K2,3,3,3,2,4,0,4,1,,,,,,1.0,0.0,1.0,1.0,1.0,1.0,,,1.0,False,,,,,,,,,,,,

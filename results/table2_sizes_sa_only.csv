@@ -1,0 +1,13 @@
+instance,|V|,|E|,chi,K,logical_vars,couplers,physical_qubits (QA),qubits / logical var,max_chain_len (QA)
+wa_run_l8_a_K3,8,10,4,3,21,48,,,
+wa_run_l8_a_K4,8,10,4,4,28,78,,,
+wa_run_l8_a_K5,8,10,4,5,35,115,,,
+wa_run_l8_b_K2,8,9,3,2,14,23,,,
+wa_run_l8_b_K3,8,9,3,3,21,45,,,
+wa_run_l8_b_K4,8,9,3,4,28,74,,,
+wa_run_l12_a_K2,12,14,3,2,22,33,,,
+wa_run_l12_a_K3,12,14,3,3,33,66,,,
+wa_run_l12_a_K4,12,14,3,4,44,110,,,
+wa_run_l12_b_K3,12,16,4,3,33,75,,,
+wa_run_l12_b_K4,12,16,4,4,44,122,,,
+wa_run_l12_b_K5,12,16,4,5,55,180,,,

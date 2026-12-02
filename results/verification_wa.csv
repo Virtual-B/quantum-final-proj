@@ -1,0 +1,5 @@
+instance,|V|,|E|,K,chi(G),A,B,A/B,bound floor(D'/K),valid assignments (bf),min conflicts (bf),num optimal assignments (bf),min model energy,B*min conflicts,energy == B*min conflicts,num ground states,expected ground states (bf/K),degeneracy matches,num non-one-hot ground states,decoded optimal assignment,all ground states one-hot and optimal,original enumeration size K^|V|,QUBO enumeration size 2^vars,logical vars
+wa_verify_1,4,4,3,3,2.0,1.0,2.0,1,12,0,12,0.0,0.0,True,4,4.0,True,0,"{0: 1, 1: 2, 2: 3, 3: 1}",True,81,512,9
+wa_verify_2,5,5,3,3,2.0,1.0,2.0,0,30,0,30,0.0,0.0,True,10,10.0,True,0,"{0: 1, 1: 3, 2: 1, 3: 3, 4: 2}",True,243,4096,12
+wa_verify_3,6,8,3,3,2.0,1.0,2.0,1,12,0,12,0.0,0.0,True,4,4.0,True,0,"{0: 1, 1: 2, 2: 3, 3: 2, 4: 3, 5: 1}",True,729,32768,15
+wa_verify_4,3,3,2,3,2.0,1.0,2.0,1,0,1,6,1.0,1.0,True,3,3.0,True,0,"{0: 1, 1: 2, 2: 1}",True,8,16,4

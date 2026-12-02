@@ -1,0 +1,153 @@
+{
+ "instance": "wa_verify_3_K3",
+ "tag": "QA_mock",
+ "mode": "mock",
+ "sampler": "dwave.system.FixedEmbeddingComposite(MockDWaveSampler)",
+ "solver": {
+  "name": "MockDwaveSampler",
+  "chip_id": "MockDWaveSampler",
+  "topology": {
+   "type": "pegasus",
+   "shape": [
+    16
+   ]
+  },
+  "num_active_qubits": 5640,
+  "num_couplers": 40484,
+  "h_range": [
+   -4.0,
+   4.0
+  ],
+  "j_range": [
+   -1.0,
+   1.0
+  ]
+ },
+ "num_reads": 2000,
+ "label": "final-wa_verify_3_K3",
+ "problem_id": "5be2508a-39ef-45ca-a660-3c5ac911383f",
+ "timing_us": {
+  "qpu_sampling_time": 82.08,
+  "qpu_anneal_time_per_sample": 20.0,
+  "qpu_readout_time_per_sample": 41.54,
+  "qpu_access_time": 8550.28,
+  "qpu_access_overhead_time": 9340.72,
+  "qpu_programming_time": 8468.2,
+  "qpu_delay_time_per_sample": 20.54,
+  "total_post_processing_time": 1124.0,
+  "post_processing_overhead_time": 1124.0
+ },
+ "chain_strength": 2.085350402210621,
+ "chain_strength_method": "default: dwave.embedding.chain_strength.uniform_torque_compensation",
+ "chain_break_method": "majority_vote",
+ "other_settings": "all other parameters at solver defaults",
+ "embedding_method": "minorminer.find_embedding (default parameter)",
+ "embedding_seed": 849604415,
+ "embedding_reused_same_graph": false,
+ "logical_variables": 15,
+ "logical_couplers": 36,
+ "physical_qubits": 20,
+ "max_chain_len": 2,
+ "mean_chain_len": 1.3333333333333333,
+ "embedding": [
+  [
+   "x_1_1",
+   [
+    5306
+   ]
+  ],
+  [
+   "x_1_2",
+   [
+    5291
+   ]
+  ],
+  [
+   "x_1_3",
+   [
+    2067
+   ]
+  ],
+  [
+   "x_2_1",
+   [
+    2098,
+    5441
+   ]
+  ],
+  [
+   "x_2_2",
+   [
+    5411
+   ]
+  ],
+  [
+   "x_2_3",
+   [
+    2113
+   ]
+  ],
+  [
+   "x_3_1",
+   [
+    2143,
+    2142
+   ]
+  ],
+  [
+   "x_3_2",
+   [
+    5426
+   ]
+  ],
+  [
+   "x_3_3",
+   [
+    2128,
+    5471
+   ]
+  ],
+  [
+   "x_4_1",
+   [
+    5276,
+    2082
+   ]
+  ],
+  [
+   "x_4_2",
+   [
+    2173
+   ]
+  ],
+  [
+   "x_4_3",
+   [
+    5336
+   ]
+  ],
+  [
+   "x_5_1",
+   [
+    5261,
+    2097
+   ]
+  ],
+  [
+   "x_5_2",
+   [
+    2188
+   ]
+  ],
+  [
+   "x_5_3",
+   [
+    5321
+   ]
+  ]
+ ],
+ "bqm_fingerprint": "dbc7f0d1ad52a090",
+ "graph_sig": "f17c7df5f2f09828",
+ "wall_time_s": 0.017,
+ "created_at": "2026-12-02T05:52:13+00:00"
+}

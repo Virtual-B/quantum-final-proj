@@ -1,0 +1,22 @@
+{
+ "instance": "wa_verify_2_K3",
+ "sampler": "dwave.samplers.SimulatedAnnealingSampler",
+ "num_reads": 2000,
+ "seed": 809075255,
+ "settings": "defaults (num_sweeps=1000, geometric beta schedule, beta_range auto)",
+ "sampler_info": {
+  "beta_range": [
+   0.08664339756999316,
+   14.180153671552183
+  ],
+  "beta_schedule_type": "geometric",
+  "timing": {
+   "preprocessing_ns": 1064100,
+   "sampling_ns": 332031800,
+   "postprocessing_ns": 401900
+  }
+ },
+ "bqm_fingerprint": "bb8345a30a48a27f",
+ "wall_time_s": 0.334,
+ "created_at": "2026-12-02T05:44:24+00:00"
+}

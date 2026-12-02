@@ -1,0 +1,266 @@
+{
+ "instance": "wa_run_l12_b_K3",
+ "tag": "QA_mock",
+ "mode": "mock",
+ "sampler": "dwave.system.FixedEmbeddingComposite(MockDWaveSampler)",
+ "solver": {
+  "name": "MockDwaveSampler",
+  "chip_id": "MockDWaveSampler",
+  "topology": {
+   "type": "pegasus",
+   "shape": [
+    16
+   ]
+  },
+  "num_active_qubits": 5640,
+  "num_couplers": 40484,
+  "h_range": [
+   -4.0,
+   4.0
+  ],
+  "j_range": [
+   -1.0,
+   1.0
+  ]
+ },
+ "num_reads": 2000,
+ "label": "final-wa_run_l12_b_K3",
+ "problem_id": "4069bdbc-c070-4e45-a28e-bd1eb2af3c5b",
+ "timing_us": {
+  "qpu_sampling_time": 82.08,
+  "qpu_anneal_time_per_sample": 20.0,
+  "qpu_readout_time_per_sample": 41.54,
+  "qpu_access_time": 8550.28,
+  "qpu_access_overhead_time": 9340.72,
+  "qpu_programming_time": 8468.2,
+  "qpu_delay_time_per_sample": 20.54,
+  "total_post_processing_time": 1124.0,
+  "post_processing_overhead_time": 1124.0
+ },
+ "chain_strength": 2.077709731235989,
+ "chain_strength_method": "default: dwave.embedding.chain_strength.uniform_torque_compensation",
+ "chain_break_method": "majority_vote",
+ "other_settings": "all other parameters at solver defaults",
+ "embedding_method": "minorminer.find_embedding (default parameter)",
+ "embedding_seed": 522142948,
+ "embedding_reused_same_graph": false,
+ "logical_variables": 33,
+ "logical_couplers": 75,
+ "physical_qubits": 43,
+ "max_chain_len": 2,
+ "mean_chain_len": 1.303030303030303,
+ "embedding": [
+  [
+   "x_1_1",
+   [
+    2009
+   ]
+  ],
+  [
+   "x_1_2",
+   [
+    5590
+   ]
+  ],
+  [
+   "x_1_3",
+   [
+    1979,
+    5575
+   ]
+  ],
+  [
+   "x_2_1",
+   [
+    5515,
+    1994
+   ]
+  ],
+  [
+   "x_2_2",
+   [
+    5605
+   ]
+  ],
+  [
+   "x_2_3",
+   [
+    1964
+   ]
+  ],
+  [
+   "x_3_1",
+   [
+    5559,
+    5558
+   ]
+  ],
+  [
+   "x_3_2",
+   [
+    5499,
+    1829
+   ]
+  ],
+  [
+   "x_3_3",
+   [
+    1739,
+    1738
+   ]
+  ],
+  [
+   "x_4_1",
+   [
+    1754
+   ]
+  ],
+  [
+   "x_4_2",
+   [
+    1769
+   ]
+  ],
+  [
+   "x_4_3",
+   [
+    5619
+   ]
+  ],
+  [
+   "x_5_1",
+   [
+    5574,
+    5573
+   ]
+  ],
+  [
+   "x_5_2",
+   [
+    1799
+   ]
+  ],
+  [
+   "x_5_3",
+   [
+    5649,
+    1709
+   ]
+  ],
+  [
+   "x_6_1",
+   [
+    1949
+   ]
+  ],
+  [
+   "x_6_2",
+   [
+    1934
+   ]
+  ],
+  [
+   "x_6_3",
+   [
+    5620
+   ]
+  ],
+  [
+   "x_7_1",
+   [
+    5634,
+    1784
+   ]
+  ],
+  [
+   "x_7_2",
+   [
+    5589
+   ]
+  ],
+  [
+   "x_7_3",
+   [
+    1724
+   ]
+  ],
+  [
+   "x_8_1",
+   [
+    5650
+   ]
+  ],
+  [
+   "x_8_2",
+   [
+    5665
+   ]
+  ],
+  [
+   "x_8_3",
+   [
+    1919
+   ]
+  ],
+  [
+   "x_9_1",
+   [
+    1889
+   ]
+  ],
+  [
+   "x_9_2",
+   [
+    5604,
+    1874
+   ]
+  ],
+  [
+   "x_9_3",
+   [
+    5680,
+    5679
+   ]
+  ],
+  [
+   "x_10_1",
+   [
+    5545
+   ]
+  ],
+  [
+   "x_10_2",
+   [
+    2024
+   ]
+  ],
+  [
+   "x_10_3",
+   [
+    5530
+   ]
+  ],
+  [
+   "x_11_1",
+   [
+    3802
+   ]
+  ],
+  [
+   "x_11_2",
+   [
+    1369
+   ]
+  ],
+  [
+   "x_11_3",
+   [
+    1354
+   ]
+  ]
+ ],
+ "bqm_fingerprint": "27fd9eb72e6068a1",
+ "graph_sig": "30114999ad43fc3a",
+ "wall_time_s": 0.016,
+ "created_at": "2026-12-02T05:52:11+00:00"
+}

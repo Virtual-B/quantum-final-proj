@@ -1,0 +1,152 @@
+{
+ "created_at": "2026-12-02T05:56:23+00:00",
+ "qpu_mode": "real",
+ "num_reads_per_sampler": 2000,
+ "base_seed": 42,
+ "software_versions": {
+  "dwave-ocean-sdk": "9.5.0",
+  "dimod": "0.12.22",
+  "dwave-system": "1.36.0",
+  "dwave-samplers": "1.8.0",
+  "dwave-cloud-client": "0.14.8",
+  "minorminer": "0.2.22",
+  "dwave-networkx": "0.8.19",
+  "networkx": "3.7",
+  "numpy": "2.4.2",
+  "pandas": "3.0.1",
+  "matplotlib": "3.10.8",
+  "python": "3.13.7"
+ },
+ "platform": "Windows-11-10.0.26200-SP0",
+ "formulation": {
+  "A_onehot": 2.0,
+  "B_conflict": 1.0,
+  "symmetry_breaking": "first link fixed to wavelength 1",
+  "variable_label": "x_<link>_<wavelength>, wavelengths 1..K"
+ },
+ "sa": {
+  "sampler": "dwave.samplers.SimulatedAnnealingSampler",
+  "settings": "defaults except num_reads and seed (num_sweeps=1000, geometric schedule, auto beta_range)",
+  "seeds": {
+   "wa_run_l8_a_K3": 925856944,
+   "wa_run_l8_a_K4": 1865155875,
+   "wa_run_l8_a_K5": 1075949003,
+   "wa_run_l8_b_K2": 2101154121,
+   "wa_run_l8_b_K3": 810308910,
+   "wa_run_l8_b_K4": 644070241,
+   "wa_run_l12_a_K2": 2114583697,
+   "wa_run_l12_a_K3": 1402693015,
+   "wa_run_l12_a_K4": 1591756853,
+   "wa_run_l12_b_K3": 1610408872,
+   "wa_run_l12_b_K4": 1422903972,
+   "wa_run_l12_b_K5": 263311737,
+   "wa_verify_1_K3": 470175410,
+   "wa_verify_2_K3": 809075255,
+   "wa_verify_3_K3": 254466648,
+   "wa_verify_4_K2": 395516287
+  }
+ },
+ "qa": {
+  "sampler": "dwave.system.FixedEmbeddingComposite(DWaveSampler)",
+  "solvers": [
+   {
+    "chip_id": "Advantage_system6",
+    "h_range": [
+     -4.0,
+     4.0
+    ],
+    "j_range": [
+     -1.0,
+     1.0
+    ],
+    "name": "Advantage_system6",
+    "num_active_qubits": 5612,
+    "num_couplers": 40088,
+    "topology": {
+     "shape": [
+      16
+     ],
+     "type": "pegasus"
+    }
+   }
+  ],
+  "embedding": "minorminer.find_embedding (defaults), seeded; reused across runs with the same logical graph",
+  "embedding_seeds": {
+   "final-wa_run_l8_a_K3": 1569105740,
+   "final-wa_run_l8_a_K4": 480526456,
+   "final-wa_run_l8_a_K5": 106822249,
+   "final-wa_run_l8_b_K2": 1360085667,
+   "final-wa_run_l8_b_K3": 1853210325,
+   "final-wa_run_l8_b_K4": 1861534857,
+   "final-wa_run_l12_a_K2": 794290412,
+   "final-wa_run_l12_a_K3": 184446755,
+   "final-wa_run_l12_a_K4": 1968212112,
+   "final-wa_run_l12_b_K3": 522142948,
+   "final-wa_run_l12_b_K4": 1144185319,
+   "final-wa_run_l12_b_K5": 1542379759,
+   "final-wa_verify_1_K3": 678294334,
+   "final-wa_verify_2_K3": 1588749316,
+   "final-wa_verify_3_K3": 849604415,
+   "final-wa_verify_4_K2": 510507558,
+   "final-wa_run_l12_b_K4_cs0.7": 1144185319,
+   "final-wa_run_l12_b_K4_cs2.8": 1144185319
+  },
+  "chain_strength": "default uniform_torque_compensation (prefactor 1.414); sweep used fixed values",
+  "chain_strengths": {
+   "final-wa_run_l8_a_K3": 2.0784906783529244,
+   "final-wa_run_l8_a_K4": 2.5138654498600355,
+   "final-wa_run_l8_a_K5": 2.884253022881314,
+   "final-wa_run_l8_b_K2": 1.5116295842566723,
+   "final-wa_run_l8_b_K3": 2.069884054723839,
+   "final-wa_run_l8_b_K4": 2.506754076490153,
+   "final-wa_run_l12_a_K2": null,
+   "final-wa_run_l12_a_K3": 2.0612414948278137,
+   "final-wa_run_l12_a_K4": 2.4996224714944453,
+   "final-wa_run_l12_b_K3": 2.077709731235989,
+   "final-wa_run_l12_b_K4": 2.513219792869841,
+   "final-wa_run_l12_b_K5": 2.8836902966984383,
+   "final-wa_verify_1_K3": null,
+   "final-wa_verify_2_K3": null,
+   "final-wa_verify_3_K3": 2.085350402210621,
+   "final-wa_verify_4_K2": null,
+   "final-wa_run_l12_b_K4_cs0.7": 1.2441682142920005,
+   "final-wa_run_l12_b_K4_cs2.8": 4.976672857168002
+  },
+  "chain_break_method": "majority_vote",
+  "other_parameters": "solver defaults (annealing_time, auto_scale, readout/programming thermalization)",
+  "problem_ids": {
+   "final-wa_run_l8_a_K3": "2cec19e7-58bd-4138-a263-ea46fd16ec80",
+   "final-wa_run_l8_a_K4": "eef724a4-e56f-4ff1-a4e3-093849a2fe9e",
+   "final-wa_run_l8_a_K5": "37629cc6-62ce-4480-8039-f03fe98338f9",
+   "final-wa_run_l8_b_K2": "3c3eaa39-2770-4f97-8198-b45ed9b72410",
+   "final-wa_run_l8_b_K3": "e8e0ee72-8db1-4510-bcbd-8be47d5964e4",
+   "final-wa_run_l8_b_K4": "620f3832-a828-4d46-a426-60011d2ca8f8",
+   "final-wa_run_l12_a_K2": "0f7a74c7-6b87-42d6-a92d-2f745b284a93",
+   "final-wa_run_l12_a_K3": "1819ee52-db52-40c8-936a-f7e02bc02309",
+   "final-wa_run_l12_a_K4": "e8305277-83f6-47d7-9798-fdb88b87fb83",
+   "final-wa_run_l12_b_K3": "bf000a32-8966-4354-a0ed-745b7979f3ce",
+   "final-wa_run_l12_b_K4": "c2920d91-ebc2-4cbf-b66a-06086f40bc89",
+   "final-wa_run_l12_b_K5": "0b2b414e-acec-469a-b098-190f354d4e83",
+   "final-wa_verify_1_K3": "b7140139-4dbd-4eb6-9179-7b482f311a83",
+   "final-wa_verify_2_K3": "bdba5816-958b-4c68-b016-6c48bdcc2225",
+   "final-wa_verify_3_K3": "2092846b-3e02-444d-a53d-9c7d929028cb",
+   "final-wa_verify_4_K2": "13aa7501-7984-4136-adad-7bcc092c52ba",
+   "final-wa_run_l12_b_K4_cs0.7": "526bc4c7-f28c-436e-91fc-4491347e6a4d",
+   "final-wa_run_l12_b_K4_cs2.8": "9ecd01f2-9134-48e3-8e82-d1c34f83b6b4"
+  },
+  "total_qpu_access_time_s": 3.8333034599999998,
+  "num_jobs": 18,
+  "note": "QPU samples are not reproducible by seed; the saved *_QA_real*.json files are the record."
+ },
+ "embedding_study_target": "Advantage_system6",
+ "instance_seeds": {
+  "wa_run_l12_a": 691108985,
+  "wa_run_l12_b": 829803661,
+  "wa_run_l8_a": 2005038116,
+  "wa_run_l8_b": 2100029040,
+  "wa_verify_1": null,
+  "wa_verify_2": null,
+  "wa_verify_3": 355206044,
+  "wa_verify_4": null
+ }
+}

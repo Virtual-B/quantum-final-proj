@@ -1,0 +1,35 @@
+{
+ "problem": "qkd_wavelength_assignment",
+ "seed": null,
+ "nodes": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   0
+  ]
+ ],
+ "generator": "hand-made: 5-ring of links w/ odd cycle",
+ "name": "wa_verify_2"
+}

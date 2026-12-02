@@ -1,0 +1,25 @@
+{
+ "problem": "qkd_wavelength_assignment",
+ "seed": null,
+ "nodes": [
+  0,
+  1,
+  2
+ ],
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   1,
+   2
+  ]
+ ],
+ "generator": "hand-made: triangle with K = 2 (K < chi)",
+ "name": "wa_verify_4"
+}
